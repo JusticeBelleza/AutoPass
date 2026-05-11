@@ -1,0 +1,18 @@
+{
+  "name": "autopass-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:mobile": "cd mobile && npx expo start",
+    "dev:backend": "cd backend && npx tsx watch src/app.ts",
+    "dev:admin": "cd admin-web && npm run dev",
+    "dev:all": "concurrently \"npm run dev:mobile\" \"npm run dev:backend\" \"npm run dev:admin\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2" 
+  }
+}
